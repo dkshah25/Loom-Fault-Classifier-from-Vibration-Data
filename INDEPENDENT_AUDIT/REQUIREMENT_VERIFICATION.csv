@@ -1,0 +1,11 @@
+requirement,status,location,evidence,explanation
+Data accounting reconciliation,PASS,outputs/dataset_inventory.csv; cleaning_log.md,224 CSV = 201+6+2+6+4+5; 223 WAV = 222+1,Every CSV row and WAV file has one documented disposition
+Label normalization (4 classes),PASS,outputs/label_mapping.csv; src/preprocessing.py,17 non-empty variants mapped to 4 canonical classes,No valid labels silently discarded
+6 cleaning rules in order,PASS,src/preprocessing.py; cleaning_log.md,Rules 1-6 applied sequentially,Matches field-notes.md
+Feature extraction & edge cases,PASS,src/feature_extraction.py,Zero/near-zero finite; 2kHz & 4kHz -> 10.0 Hz,Handles variable sample rates and avoids div-by-zero
+Data leakage check,PASS,src/train.py,0 loom overlap across all 4 GroupKFold folds,IDs/halls/notes excluded from X
+Metric reproduction,PASS,README.md; results/model_comparison.csv,Pooled OOF 0.9266 vs Fold Mean 0.9330,Exact match; README explicitly labels Pooled OOF vs Fold Mean +/- Std
+Error analysis (15 recordings),PASS,error_review.md; outputs/error_analysis_15.csv,12 misclassified + 3 least-confident correct,Grounded in extracted features and spectra
+Unknown predictions (6 recordings),PASS,outputs/uninspected_predictions.csv,6 unlabelled IDs; 0 overlap with train,Valid labels and probabilities in [0;1]
+Notebook execution,PASS,notebooks/loom_vibration_starter_executed.ipynb,6/6 code cells executed in fresh Jupyter kernel via nbconvert,Exit code 0 (267768 bytes) with all outputs and plots visible
+Documentation & deliverables,PASS,README.md; MODEL_CARD.md; EDA_REPORT.md,All requested files present,Consistent with reproduced outputs

@@ -1,0 +1,7 @@
+recording_id,file,loom_id,hall,recorded_on,recorded_at,sample_rate_hz
+LV-0006,wav/lv_0006.wav,B-08,B,2026-09-02,08:09,2000
+LV-0008,wav/lv_0008.wav,B-02,B,2026-09-02,09:19,2000
+LV-0052,wav/lv_0052.wav,B-05,B,2026-09-08,09:39,2000
+LV-0058,wav/lv_0058.wav,A-04,A,2026-09-08,23:19,2000
+LV-0104,wav/lv_0104.wav,A-01,A,2026-09-14,15:52,2000
+LV-0180,wav/lv_0180.wav,A-02,A,2026-09-24,23:16,2000

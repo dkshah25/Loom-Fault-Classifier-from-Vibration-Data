@@ -1,0 +1,23 @@
+=== Scheme A: Random Forest (StratifiedKFold, n_splits=5, shuffle=True, random_state=42) ===
+              precision    recall  f1-score   support
+
+      normal     0.9840    0.9919    0.9880       124
+bearing_wear     1.0000    0.9630    0.9811        27
+   belt_slip     0.9524    0.9524    0.9524        21
+misalignment     1.0000    1.0000    1.0000        29
+
+    accuracy                         0.9851       201
+   macro avg     0.9841    0.9768    0.9804       201
+weighted avg     0.9852    0.9851    0.9851       201
+
+=== Scheme B: Random Forest (GroupKFold, n_splits=4, groups=loom_id) ===
+              precision    recall  f1-score   support
+
+      normal     0.9667    0.9355    0.9508       124
+bearing_wear     0.8966    0.9630    0.9286        27
+   belt_slip     0.7917    0.9048    0.8444        21
+misalignment     1.0000    0.9655    0.9825        29
+
+    accuracy                         0.9403       201
+   macro avg     0.9137    0.9422    0.9266       201
+weighted avg     0.9438    0.9403    0.9413       201

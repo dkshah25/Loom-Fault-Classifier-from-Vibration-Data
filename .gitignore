@@ -1,0 +1,11 @@
+# Raw dataset & archives
+*.zip
+*.wav
+torodo-ai-machine-learning-task-2/
+
+# Python cache & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
